@@ -21,7 +21,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@tanstack/react-query-devtools": "5.108.9",
+    "@tanstack/react-query-devtools": "^5.108.9",
     "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
     "@types/node": "26.6.12",
